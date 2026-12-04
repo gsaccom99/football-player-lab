@@ -1,7 +1,7 @@
 {
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "ee86c9377be73bd822451a022dc50d04b0e83e75",
-  "source_updated_at": "2026-12-03T09:18:32Z",
+  "source_commit": "378f5e3818f40182f87ddf5dfe8a70180c62d6e7",
+  "source_updated_at": "2026-12-04T16:16:01Z",
   "competitions": [
     {
       "season": "2025/26",
@@ -91,7 +91,7 @@
       "finished_matches": 15,
       "matches_with_player_stats": 15,
       "coverage_pct": 100.0,
-      "players": 66
+      "players": 67
     },
     {
       "season": "2026/27",
@@ -106,10 +106,10 @@
       "season": "2026/27",
       "competition": "Premier League",
       "latest_source_bucket": 13,
-      "finished_matches": 129,
-      "matches_with_player_stats": 121,
-      "coverage_pct": 93.8,
-      "players": 537
+      "finished_matches": 130,
+      "matches_with_player_stats": 130,
+      "coverage_pct": 100.0,
+      "players": 539
     },
     {
       "season": "2026/27",

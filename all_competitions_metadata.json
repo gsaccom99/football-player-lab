@@ -1,7 +1,7 @@
 {
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "42c2a640fb225d43498b7a56a0e9be04e7ecba28",
-  "source_updated_at": "2026-12-08T19:41:09Z",
+  "source_commit": "4436a0e074901c5fa0fa663c03da85f541afeb47",
+  "source_updated_at": "2026-12-09T22:40:53Z",
   "competitions": [
     {
       "season": "2025/26",
@@ -51,9 +51,9 @@
     {
       "season": "2026/27",
       "competition": "Champions League",
-      "latest_source_bucket": 12,
-      "finished_matches": 25,
-      "matches_with_player_stats": 25,
+      "latest_source_bucket": 15,
+      "finished_matches": 28,
+      "matches_with_player_stats": 28,
       "coverage_pct": 100.0,
       "players": 128
     },

@@ -1,7 +1,7 @@
 {
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "2280163eb51d4543c218449418eaf4afbdc3ec34",
-  "source_updated_at": "2026-12-11T00:30:51Z",
+  "source_commit": "97de3944dc9ec64900886c22dfacb10fbbf7780c",
+  "source_updated_at": "2026-12-12T00:43:38Z",
   "competitions": [
     {
       "season": "2025/26",
@@ -69,9 +69,9 @@
     {
       "season": "2026/27",
       "competition": "Conference League",
-      "latest_source_bucket": 12,
-      "finished_matches": 4,
-      "matches_with_player_stats": 4,
+      "latest_source_bucket": 15,
+      "finished_matches": 5,
+      "matches_with_player_stats": 5,
       "coverage_pct": 100.0,
       "players": 25
     },
@@ -87,11 +87,11 @@
     {
       "season": "2026/27",
       "competition": "Europa League",
-      "latest_source_bucket": 12,
-      "finished_matches": 15,
-      "matches_with_player_stats": 15,
+      "latest_source_bucket": 15,
+      "finished_matches": 18,
+      "matches_with_player_stats": 18,
       "coverage_pct": 100.0,
-      "players": 67
+      "players": 68
     },
     {
       "season": "2026/27",

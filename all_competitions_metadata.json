@@ -1,7 +1,7 @@
 {
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "48d8c6fa68b916217a962a70d60a8807279dcd84",
-  "source_updated_at": "2026-12-16T03:03:54Z",
+  "source_commit": "cf18dafa1ee988b0c4b551e267a86f4cb9aba78a",
+  "source_updated_at": "2026-12-16T18:13:17Z",
   "competitions": [
     {
       "season": "2025/26",
@@ -78,11 +78,11 @@
     {
       "season": "2026/27",
       "competition": "EFL Cup",
-      "latest_source_bucket": 9,
-      "finished_matches": 30,
-      "matches_with_player_stats": 30,
+      "latest_source_bucket": 16,
+      "finished_matches": 31,
+      "matches_with_player_stats": 31,
       "coverage_pct": 100.0,
-      "players": 478
+      "players": 479
     },
     {
       "season": "2026/27",

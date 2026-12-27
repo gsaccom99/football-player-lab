@@ -1,7 +1,7 @@
 {
   "season": "2026/27",
   "competition": "Premier League",
-  "latest_gameweek": 16,
+  "latest_gameweek": 17,
   "gameweeks_included": [
     1,
     2,
@@ -18,11 +18,12 @@
     13,
     14,
     15,
-    16
+    16,
+    17
   ],
-  "matches": 160,
+  "matches": 165,
   "players": 551,
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "825045d47d2c0ea612f964fe03c9e737acc7aef9",
-  "source_updated_at": "2026-12-26T03:15:47Z"
+  "source_commit": "5421f61e5937d98b006d17b0e73bc5f37c2c754f",
+  "source_updated_at": "2026-12-27T02:45:04Z"
 }

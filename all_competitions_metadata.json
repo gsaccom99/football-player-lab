@@ -1,7 +1,7 @@
 {
   "source": "olbauday/FPL-Core-Insights",
-  "source_commit": "7299a0e8981540e4820a7445fa44dc74aa50c2b2",
-  "source_updated_at": "2026-12-27T14:44:36Z",
+  "source_commit": "4b49f02ca36a652d61a846af3d5371811985d980",
+  "source_updated_at": "2026-12-28T18:02:03Z",
   "competitions": [
     {
       "season": "2025/26",
@@ -106,10 +106,10 @@
       "season": "2026/27",
       "competition": "Premier League",
       "latest_source_bucket": 17,
-      "finished_matches": 167,
-      "matches_with_player_stats": 167,
+      "finished_matches": 170,
+      "matches_with_player_stats": 170,
       "coverage_pct": 100.0,
-      "players": 555
+      "players": 557
     },
     {
       "season": "2026/27",
